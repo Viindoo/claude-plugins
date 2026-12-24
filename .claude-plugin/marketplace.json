@@ -5,6 +5,9 @@
     "name": "Viindoo",
     "url": "https://github.com/Viindoo"
   },
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official"
+  ],
   "plugins": [
     {
       "name": "odoo-ai-agents",
